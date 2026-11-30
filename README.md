@@ -60,6 +60,9 @@
 ## Day 26: Water (QGIS)
 ![alt text](images_all/day_26_water.png)
 
+## Day 28: Feeling (Python)
+![alt text](images_all/day_28_feellings.png)
+
 
 
 
