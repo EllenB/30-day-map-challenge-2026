@@ -63,6 +63,9 @@
 ## Day 28: Feeling (Python)
 ![alt text](images_all/day_28_feelings.png)
 
+## Day 29: Raster (Python)
+![alt text](images_all/day_29_raster.png)
+
 
 
 
