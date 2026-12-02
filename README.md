@@ -66,6 +66,9 @@
 ## Day 29: Raster (Python)
 ![alt text](images_all/day_29_raster.png)
 
+## Day 30: Pen and paper (by hand)
+![alt text](images_all/day_30_pen_and_paper.png)
+
 
 
 
